@@ -3,6 +3,26 @@
   "notes": "Snapshot of first arXiv submission dates and Orbit publication years. Orbit collection is best-effort HTML parsing (not a stable official feed); no entries are removed on source failure.",
   "papers": [
     {
+      "id": "2612.13990",
+      "title": "A short proof of a conjecture/theorem about redundancy of Carleson frames",
+      "authors": [
+        "Ole Christensen",
+        "Marzieh Hasannasab",
+        "Diana Stoeva"
+      ],
+      "published": "2026-12-08",
+      "date_precision": "day",
+      "primary_category": "math.FA",
+      "arxiv_id": "2612.13990",
+      "url": "https://arxiv.org/abs/2612.13990",
+      "orbit_url": null,
+      "orbit_year": null,
+      "matched_members": [
+        "Marzieh Hasannasab",
+        "Ole Christensen"
+      ]
+    },
+    {
       "id": "2611.05337",
       "title": "On the Gabor frame set of polynomial-Gaussian windows",
       "authors": [
