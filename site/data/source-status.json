@@ -1,12 +1,12 @@
 {
-  "checked_at": "2027-01-01T13:45:02.283318+00:00",
+  "checked_at": "2027-01-02T12:21:16.733773+00:00",
   "healthy": false,
   "sources": {
     "arxiv": {
       "status": "ok",
       "entries": 67,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T13:45:02.283318+00:00"
+      "last_success": "2027-01-02T12:21:16.733773+00:00"
     },
     "orbit": {
       "status": "error",
@@ -31,7 +31,7 @@
           "error": "HTTP 403 (Cloudflare challenge): access denied by orbit.dtu.dk; request an approved DTU integration; no retry attempted"
         }
       ],
-      "consecutive_failures": 80,
+      "consecutive_failures": 81,
       "last_success": null
     }
   }
